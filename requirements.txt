@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pymysql
+passlib
+pyjwt
+python-multipart
